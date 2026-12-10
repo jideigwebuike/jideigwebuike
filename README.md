@@ -15,22 +15,6 @@ and am available for freelance and contract development projects.
 
 ## Featured Projects
 
-### Bodmak
-
-A peer-to-peer transaction platform inspired by my firsthand
-experience operating in digital financial marketplaces.
-
-Key areas of development:
-
-- Transaction management and marketplace workflows
-- Authentication and role-based authorization
-- Real-time messaging and notifications
-- Relational database architecture
-- Transaction participant access controls
-- Production deployment and security improvements
-
-**Live application:** [bodmak.com](https://bodmak.com)
-
 ### Our New Nigeria
 
 A civic technology platform developed and deployed in December
@@ -48,6 +32,22 @@ Key areas of development:
 - Unit and integration testing
 
 **Live application:** [ournewnigeria.com](https://ournewnigeria.com)
+
+### Bodmak
+
+A peer-to-peer transaction platform inspired by my firsthand
+experience operating in digital financial marketplaces.
+
+Key areas of development:
+
+- Transaction management and marketplace workflows
+- Authentication and role-based authorization
+- Real-time messaging and notifications
+- Relational database architecture
+- Transaction participant access controls
+- Production deployment and security improvements
+
+**Live application:** [bodmak.com](https://bodmak.com)
 
 ## Technical Skills
 
