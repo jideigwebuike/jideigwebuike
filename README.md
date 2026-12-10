@@ -33,6 +33,8 @@ Key areas of development:
 
 **Live application:** [ournewnigeria.com](https://ournewnigeria.com)
 
+**Engineering case study:** [Our New Nigeria Showcase](https://github.com/jideigwebuike/ournewnigeria-showcase)
+
 ### Bodmak
 
 A peer-to-peer transaction platform inspired by my firsthand
@@ -48,6 +50,8 @@ Key areas of development:
 - Production deployment and security improvements
 
 **Live application:** [bodmak.com](https://bodmak.com)
+
+**Engineering case study:** [Bodmak Showcase](https://github.com/jideigwebuike/bodmak-showcase)
 
 ## Technical Skills
 
